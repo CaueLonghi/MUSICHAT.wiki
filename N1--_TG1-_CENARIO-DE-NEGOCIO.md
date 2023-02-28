@@ -63,5 +63,5 @@
 6.	USUARIO SELECIONA O BOTAO “PLAY”
 7.	MUSICA INICIA.
 
-**# DIAGRAMA DE CASO DE USO**
+# **DIAGRAMA DE CASO DE USO**
 ![diagramaMusichat drawio](https://user-images.githubusercontent.com/99998378/221717399-61e21bdd-c080-437d-bd01-ce3939c0288a.png)
