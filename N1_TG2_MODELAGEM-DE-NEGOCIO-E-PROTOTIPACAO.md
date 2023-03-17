@@ -3,7 +3,7 @@ Modelagem de negócio
 
 Prototipação: 
 
-**### PAGINA HOME**
+### **PAGINA HOME**
 ![image](https://user-images.githubusercontent.com/99998378/225796580-aa84ab1b-a0fc-4e64-a911-b4aff0963df6.png)
 
 **### PAGINA FAVORITOS**
