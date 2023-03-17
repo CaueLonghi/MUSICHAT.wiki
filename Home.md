@@ -6,6 +6,8 @@ Acredita-se que a musica é um grande agente influenciador de emoções e sentim
 
 O produto funcionará como uma rede social, onde o sistema possibilita o usuário a compartilhar seus sentimentos por meio de musicas de forma totalmente interativa e conectiva. O software possibilita o compartilhamento por meio de “feelings” (trechos que representam o estado emocional temporal), destaques (post de 24hrs, representante diário) e flashs (posts curtos que possibilitam o usuário a compartilhar der maneira rápido trechos da track desejada, com duração de 24hrs), isso tudo acompanhada por “reacts” e direct “messages” que implementam a interação com os “followers”. Além de tudo, o usuário terá a possibilidade de criar grupos interativos baseados em estilos musicais, trazendo representatividade entre usuários.
 
+![image](https://user-images.githubusercontent.com/99998378/225801107-5aaa2164-0105-41b3-86b8-152491d086f1.png)
+
 
 ***
 
