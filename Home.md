@@ -1,6 +1,5 @@
 
 ***
-
 # MUSICHAT
 
 Acredita-se que a musica é um grande agente influenciador de emoções e sentimentos, podendo tornar-se um remédio cotidiano que nos ajuda a encarar certas situações e manter o equilíbrio. Juntando isso ao mundo da tecnologia, cria-se a ideia de conectar ,as pessoas por meio da sonoridade, possibilitando o compartilhamento momentâneo de emoções por meio de representações musicais e contato direto via chat.
