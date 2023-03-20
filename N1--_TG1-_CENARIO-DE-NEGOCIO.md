@@ -14,6 +14,7 @@
 
 ### USUARIO COMUM
 1.	CRIAÇAO DE CONTA
+
 a.	Usuario sem cadastro no sistema deve criar sua conta usando email, nome, telefone e senha
 
 2.	LOGIN
