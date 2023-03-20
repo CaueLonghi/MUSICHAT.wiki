@@ -15,10 +15,13 @@
 ### USUARIO COMUM
 1.	CRIAÇAO DE CONTA
 a.	Usuario sem cadastro no sistema deve criar sua conta usando email, nome, telefone e senha
+
 2.	LOGIN
 a.	Usuário cadastrado no sistema acessa sua conta por meio do login
+
 3.	PLAY
 a.	Usuario seleciona uma música e a reproduz no reprodutor de música.
+
 4.	PAUSE
 a.	Usuario pausa a musica em reprodução.
 5.	AVANÇAR
