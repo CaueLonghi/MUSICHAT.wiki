@@ -32,45 +32,45 @@
 7.	CURTIR
 >a.	Usuario curte a musica, adicionando à musicas curtidas, na biblioteca.
 8.	REMOVER CURTIDA
-a.	Usuario remove curtida da musica, removendo da biblioteca.
+>a.	Usuario remove curtida da musica, removendo da biblioteca.
 9.	CRIAR PLAYLIST
-a.	Usuario cria uma seleção de musicas.
+>a.	Usuario cria uma seleção de musicas.
 10.	ADICIONAR MÚSICA NA PLAYLIST
-a.	Usuario adiciona a música na seleção.
+>a.	Usuario adiciona a música na seleção.
 11.	APAGAR PLAYLIST
-a.	Usuario remove a seleção de musicas salvas.
+>a.	Usuario remove a seleção de musicas salvas.
 12.	ADICIONAR “FEEL”
-a.	Usuario publica seu FEEL no feed.
+>a.	Usuario publica seu FEEL no feed.
 13.	REMOVER “FEEL”
-a.	Usuario remove seu FEEL no feed.
+>a.	Usuario remove seu FEEL no feed.
 14.	COMENTAR “FEEL”
-a.	Usuario comenta no FEEL de seus amigos no feed.
+>a.	Usuario comenta no FEEL de seus amigos no feed.
 15.	REAGIR “FEEL”
-a.	Usuario reage com emojis no FEEL de seus amigos no feed.
+>a.	Usuario reage com emojis no FEEL de seus amigos no feed.
 16.	SEGUIR
-a.	Usuario seleciona um usuário para seguir.
+>a.	Usuario seleciona um usuário para seguir.
 17.	DEIXAR DE SEGUIR
-a.	Usuario seleciona um usuário para deixar de seguir.
+>a.	Usuario seleciona um usuário para deixar de seguir.
 18.	ENVIAR MENSAGEM PARA USUARIO SELECIONADO
-a.	Usuario seleciona um outro usuário para enviar uma mensagem de texto.
+>a.	Usuario seleciona um outro usuário para enviar uma mensagem de texto.
 19.	CRIAR COMUNIDADE
-a.	Usuario cria um grupo de pessoas em chat para se comunicar.
+>a.	Usuario cria um grupo de pessoas em chat para se comunicar.
 20.	ENTRAR EM UMA COMUNIDADE
-a.	Usuario entra em um grupo de chat já existente.
+>a.	Usuario entra em um grupo de chat já existente.
 21.	DEIXAR UMA COMUNIDADE
-a.	Usuario deixa um grupo de chat já incluído.
+>a.	Usuario deixa um grupo de chat já incluído.
 22.	ENVIAR MÚSICA
-a.	Usuario envia uma música selecionada para um outro usuário via chat.
+>a.	Usuario envia uma música selecionada para um outro usuário via chat.
 23.	ADICIONAR “FLASH”
-a.	Usuario adiciona FLASH ao feed.
+>a.	Usuario adiciona FLASH ao feed.
 24.	COMPARTILHAR “FLASH”
-a.	Usuario compartilha FLASH em um chat privado ou grupo.
+>a.	Usuario compartilha FLASH em um chat privado ou grupo.
 25.	REMOVER “FLASH”
-a.	Usuario remove FLASH do feed.
+>a.	Usuario remove FLASH do feed.
 26.	COMENTAR “FLASH”
-a.	Usuario comenta FLASH dos seus amigos do feed.
+>a.	Usuario comenta FLASH dos seus amigos do feed.
 27.	REAGIR “FLASH”
-a.	Usuario reage com emoji no FLASH dos seus amigos do feed.
+>a.	Usuario reage com emoji no FLASH dos seus amigos do feed.
 
 
 
