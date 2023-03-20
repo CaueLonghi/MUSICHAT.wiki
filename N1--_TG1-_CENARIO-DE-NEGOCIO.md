@@ -55,101 +55,14 @@
 8.	HERDA CARACTERISTICAS DO USUARIO COMUM.
 
 ### CASO DE USO – APERTAR O PLAY
-<html xmlns:v="urn:schemas-microsoft-com:vml"
-xmlns:o="urn:schemas-microsoft-com:office:office"
-xmlns:x="urn:schemas-microsoft-com:office:excel"
-xmlns="http://www.w3.org/TR/REC-html40">
 
-<head>
+![image](https://user-images.githubusercontent.com/99998378/226329067-42a3c8af-a5c6-46b7-824e-25aa3e2ba12b.png)
 
-<meta name=ProgId content=Excel.Sheet>
-<meta name=Generator content="Microsoft Excel 15">
-<link id=Main-File rel=Main-File
-href="file:///C:/Users/cauel/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
-<link rel=File-List
-href="file:///C:/Users/cauel/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
-<style>
-<!--table
-	{mso-displayed-decimal-separator:"\,";
-	mso-displayed-thousand-separator:"\.";}
-@page
-	{margin:.75in .7in .75in .7in;
-	mso-header-margin:.3in;
-	mso-footer-margin:.3in;}
-tr
-	{mso-height-source:auto;}
-col
-	{mso-width-source:auto;}
-br
-	{mso-data-placement:same-cell;}
-td
-	{padding-top:1px;
-	padding-right:1px;
-	padding-left:1px;
-	mso-ignore:padding;
-	color:black;
-	font-size:11.0pt;
-	font-weight:400;
-	font-style:normal;
-	text-decoration:none;
-	font-family:Calibri, sans-serif;
-	mso-font-charset:0;
-	mso-number-format:General;
-	text-align:general;
-	vertical-align:bottom;
-	border:none;
-	mso-background-source:auto;
-	mso-pattern:auto;
-	mso-protection:locked visible;
-	white-space:nowrap;
-	mso-rotate:0;}
-.xl63
-	{white-space:normal;}
-.xl64
-	{font-weight:700;
-	vertical-align:middle;
-	border:.5pt solid #757171;
-	background:#D9E1F2;
-	mso-pattern:black none;
-	white-space:normal;}
-.xl65
-	{vertical-align:middle;
-	border:.5pt solid #757171;
-	background:#D9E1F2;
-	mso-pattern:black none;
-	white-space:normal;}
-.xl66
-	{font-weight:700;
-	text-align:center;
-	vertical-align:middle;
-	border:.5pt solid #757171;
-	background:#D9E1F2;
-	mso-pattern:black none;
-	white-space:normal;}
--->
-</style>
-</head>
+![image](https://user-images.githubusercontent.com/99998378/226329085-e9bccbcd-bc94-4bdd-bbf8-5451612d58a8.png)
 
-<body link="#0563C1" vlink="#954F72">
+![image](https://user-images.githubusercontent.com/99998378/226329112-af4461ff-9ed5-46ca-b843-187c18c96914.png)
 
-
-
-Especificação   de caso de uso
---
-Identificador | UC01
-Nome | APERTAR   O PLAY
-Ator | Client/Usuario
-Sumário | Quando   um usuario seleciona uma musica, é levado para uma tela REPRODUTOR, do qual   exibe a musica que esta sendo tocada no momentos e alguns botoes de   reproducao. Nesta em especifico, o usuario seleciona o botao PLAY no   reprodutor
-Pré-condição | Ter   uma musica no reprodutor
-Pós-condição | Musica   tocando.
-Pontos de Inclusão |  
-Pontos de Extensão |  
-
-
-
-</body>
-
-</html>
+![image](https://user-images.githubusercontent.com/99998378/226329130-578a2fd8-2f4a-4581-bcaa-eaaaedecfff3.png)
 
 
 # **DIAGRAMA DE CASO DE USO**
