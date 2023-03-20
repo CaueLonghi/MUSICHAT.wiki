@@ -21,16 +21,16 @@
 >a.	Usuário cadastrado no sistema acessa sua conta por meio do login
 
 3.	PLAY
-a.	Usuario seleciona uma música e a reproduz no reprodutor de música.
+>a.	Usuario seleciona uma música e a reproduz no reprodutor de música.
 
 4.	PAUSE
-a.	Usuario pausa a musica em reprodução.
+>a.	Usuario pausa a musica em reprodução.
 5.	AVANÇAR
-a.	Usuario avanca para a próxima musica na fila, caso haja.
+>a.	Usuario avanca para a próxima musica na fila, caso haja.
 6.	RETROCEDER
-a.	Usuario retrocede para a musica anterior da fila.
+>a.	Usuario retrocede para a musica anterior da fila.
 7.	CURTIR
-a.	Usuario curte a musica, adicionando à musicas curtidas, na biblioteca.
+>a.	Usuario curte a musica, adicionando à musicas curtidas, na biblioteca.
 8.	REMOVER CURTIDA
 a.	Usuario remove curtida da musica, removendo da biblioteca.
 9.	CRIAR PLAYLIST
