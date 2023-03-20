@@ -14,32 +14,59 @@
 
 ### USUARIO COMUM
 1.	CRIAÇAO DE CONTA
+a.	Usuario sem cadastro no sistema deve criar sua conta usando email, nome, telefone e senha
 2.	LOGIN
+a.	Usuário cadastrado no sistema acessa sua conta por meio do login
 3.	PLAY
+a.	Usuario seleciona uma música e a reproduz no reprodutor de música.
 4.	PAUSE
+a.	Usuario pausa a musica em reprodução.
 5.	AVANÇAR
+a.	Usuario avanca para a próxima musica na fila, caso haja.
 6.	RETROCEDER
+a.	Usuario retrocede para a musica anterior da fila.
 7.	CURTIR
+a.	Usuario curte a musica, adicionando à musicas curtidas, na biblioteca.
 8.	REMOVER CURTIDA
+a.	Usuario remove curtida da musica, removendo da biblioteca.
 9.	CRIAR PLAYLIST
+a.	Usuario cria uma seleção de musicas.
 10.	ADICIONAR MÚSICA NA PLAYLIST
+a.	Usuario adiciona a música na seleção.
 11.	APAGAR PLAYLIST
+a.	Usuario remove a seleção de musicas salvas.
 12.	ADICIONAR “FEEL”
+a.	Usuario publica seu FEEL no feed.
 13.	REMOVER “FEEL”
+a.	Usuario remove seu FEEL no feed.
 14.	COMENTAR “FEEL”
+a.	Usuario comenta no FEEL de seus amigos no feed.
 15.	REAGIR “FEEL”
+a.	Usuario reage com emojis no FEEL de seus amigos no feed.
 16.	SEGUIR
+a.	Usuario seleciona um usuário para seguir.
 17.	DEIXAR DE SEGUIR
+a.	Usuario seleciona um usuário para deixar de seguir.
 18.	ENVIAR MENSAGEM PARA USUARIO SELECIONADO
+a.	Usuario seleciona um outro usuário para enviar uma mensagem de texto.
 19.	CRIAR COMUNIDADE
+a.	Usuario cria um grupo de pessoas em chat para se comunicar.
 20.	ENTRAR EM UMA COMUNIDADE
+a.	Usuario entra em um grupo de chat já existente.
 21.	DEIXAR UMA COMUNIDADE
+a.	Usuario deixa um grupo de chat já incluído.
 22.	ENVIAR MÚSICA
+a.	Usuario envia uma música selecionada para um outro usuário via chat.
 23.	ADICIONAR “FLASH”
+a.	Usuario adiciona FLASH ao feed.
 24.	COMPARTILHAR “FLASH”
+a.	Usuario compartilha FLASH em um chat privado ou grupo.
 25.	REMOVER “FLASH”
+a.	Usuario remove FLASH do feed.
 26.	COMENTAR “FLASH”
+a.	Usuario comenta FLASH dos seus amigos do feed.
 27.	REAGIR “FLASH”
+a.	Usuario reage com emoji no FLASH dos seus amigos do feed.
 
 
 
