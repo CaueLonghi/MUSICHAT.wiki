@@ -1,9 +1,11 @@
-![Main](https://github.com/CaueLonghi/MUSICHAT/assets/99998378/c8badeb0-0f75-4b9a-85c4-02280107f2f7)
+**# Diagrama de Componentes**
+![tg52](https://github.com/CaueLonghi/MUSICHAT/assets/99998378/8fae4c0f-6606-43c6-9b05-050df6de0219)
 
-* Interface Login se conecta com a regras de negocio para fazer verificacoes de login
-* As regras de negocio permitem acesso as interfaces, que dependem do OK do negócio, se tornando tambem dependente dos objetos para a verificacao.
-* Interfaces de usúario, se ligam a aplicacao, que se baseam em controllers para fazer a ações solicitadas pelo usuario.
-* Toda a aplicacao se torna dependente dos DB, ja que todas as consultas sao realizadas nele.
+
+* **Interface Autenticação** se conecta com a os **Autenticadores** para fazer verificações de login
+* Os **Autenticadores** permitem acesso a **Interface do App**, que dependem do OK do negócio, se tornando também dependente do **Gerenciador do App** para cada ação dentro do aplicativo, como abrir um chat ou musica.
+* No **SGBD**, é onde fica armazenado todas as musicas e informações dos artistas e usuários comuns, toda requisição deve ser feita finalmente por lá.
+* O acesso das **Entidades ** é realizado tanto quanto pelos **Gerenciadores**, quanto pelas **Interfaces**para a exibição das informações.
 
 
 
