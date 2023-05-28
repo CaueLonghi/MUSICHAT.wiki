@@ -1,4 +1,4 @@
-**# Diagrama de Componentes**
+# **Diagrama de Componentes**
 ![tg52](https://github.com/CaueLonghi/MUSICHAT/assets/99998378/8fae4c0f-6606-43c6-9b05-050df6de0219)
 
 
