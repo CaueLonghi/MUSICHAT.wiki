@@ -8,8 +8,3 @@
 * Toda a aplicação se torna dependente da camada de **_Dados_**, já que todas as consultas são realizadas nele.
 
 
-***
-
-# **Diagrama de Camadas**
-
-
