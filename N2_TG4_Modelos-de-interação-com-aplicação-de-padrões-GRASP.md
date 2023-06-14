@@ -1,7 +1,5 @@
 ## Modelos de interação com aplicação de padrões GRASP
 
-***
-
 ![buscarSelect drawio](https://github.com/CaueLonghi/MUSICHAT/assets/99998378/fbfd9f5d-5ded-4b93-9bf8-9ab844de1e0a)
 
 ***
