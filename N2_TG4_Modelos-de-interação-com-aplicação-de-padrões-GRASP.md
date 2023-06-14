@@ -1,7 +1,6 @@
 TG4 - Modelos de interação com aplicação de padrões GRASP
 
-![edu trab drawio](https://github.com/CaueLonghi/MUSICHAT/assets/111789915/5fce7a09-ff98-43fd-8164-75f85b034511)
-
+![buscarSelect drawio](https://github.com/CaueLonghi/MUSICHAT/assets/99998378/fbfd9f5d-5ded-4b93-9bf8-9ab844de1e0a)
 
 - O objeto "Comunidade" atua como um criador, criando uma nova instância de si mesmo quando o usuário seleciona uma comunidade para entrar. Isso segue o padrão Creator.
 
